@@ -1,4 +1,4 @@
-import numpy as np
+import numpy as np   
 import matplotlib.pyplot as plt
 import random
 
@@ -118,3 +118,4 @@ fig.suptitle('Análisis Multifacético de Datos Numéricos', fontsize=20, fontwe
 
 plt.tight_layout(rect=[0, 0, 1, 0.98])
 plt.show()
+
